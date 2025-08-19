@@ -1,0 +1,39 @@
+ht<!DOCTYPE html>
+<html>
+<head>
+    <title>RWF Quick Loans</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 15px; }
+        .loan-option { border: 1px solid #e1e1e1; border-radius: 8px; padding: 15px; margin: 15px 0; }
+        .btn { background: #2ecc71; color: white; padding: 10px 15px; text-decoration: none; border-radius: 5px; display: inline-block; }
+        header { background: #3498db; color: white; padding: 20px; border-radius: 8px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>RWF Quick Loans</h1>
+        <p>Get emergency cash in Rwanda fast!</p>
+    </header>
+
+    <div class="loan-option">
+        <h3>Personal Loan</h3>
+        <p>10,000 - 100,000 RWF</p>
+        <p>24 hour approval</p>
+        <a href="https://wa.me/250YOURPHONE?text=I%20need%20a%20personal%20loan" class="btn">Apply via WhatsApp</a>
+    </div>
+
+    <div class="loan-option">
+        <h3>Business Loan</h3>
+        <p>50,000 - 500,000 RWF</p>
+        <p>Low interest rates</p>
+        <a href="https://wa.me/250YOURPHONE?text=I%20need%20a%20business%20loan" class="btn">Apply via WhatsApp</a>
+    </div>
+
+    <footer>
+        <p>Contact: +250 YOURPHONE | Kigali, Rwanda</p>
+    </footer>
+</body>
+  </html>
+
+  
